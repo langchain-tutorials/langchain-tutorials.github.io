@@ -278,5 +278,10 @@
     "title": "LangChain Agents: Optimize Tool Use & Context for Lower Costs",
     "permalink": "langchain-agent-optimize-tool-context-cost",
     "date": "2026-11-28T03:43:57.389575"
+  },
+  "build langgraph agent handoffs: multi-agent collaboration tutorial": {
+    "title": "Build LangGraph Agent Handoffs: Multi-Agent Collaboration Tutorial",
+    "permalink": "langgraph-agent-handoffs",
+    "date": "2026-11-28T18:41:43.715693"
   }
 }
