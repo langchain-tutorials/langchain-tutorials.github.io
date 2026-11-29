@@ -288,5 +288,10 @@
     "title": "LangGraph Agents: Build Custom AI Workflows from Scratch in Python",
     "permalink": "build-langgraph-agent-scratch-python",
     "date": "2026-11-29T02:50:43.184725"
+  },
+  "evaluate langchain ai agents: closed-loop testing with langgraph": {
+    "title": "Evaluate LangChain AI Agents: Closed-Loop Testing with LangGraph",
+    "permalink": "langchain-agent-closed-loop-evaluation",
+    "date": "2026-11-29T19:00:48.330774"
   }
 }
