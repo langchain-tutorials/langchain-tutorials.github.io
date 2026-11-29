@@ -283,5 +283,10 @@
     "title": "Build LangGraph Agent Handoffs: Multi-Agent Collaboration Tutorial",
     "permalink": "langgraph-agent-handoffs",
     "date": "2026-11-28T18:41:43.715693"
+  },
+  "langgraph agents: build custom ai workflows from scratch in python": {
+    "title": "LangGraph Agents: Build Custom AI Workflows from Scratch in Python",
+    "permalink": "build-langgraph-agent-scratch-python",
+    "date": "2026-11-29T02:50:43.184725"
   }
 }
