@@ -298,5 +298,10 @@
     "title": "Building Resilient Multi-Agent Systems with LangGraph & LangChain",
     "permalink": "langgraph-multi-agent-patterns",
     "date": "2026-11-30T03:09:28.099789"
+  },
+  "build interactive ai apps: langgraph agents with streamlit ui": {
+    "title": "Build Interactive AI Apps: LangGraph Agents with Streamlit UI",
+    "permalink": "langgraph-streamlit-ui",
+    "date": "2026-11-30T23:56:23.268045"
   }
 }
