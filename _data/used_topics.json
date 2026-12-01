@@ -303,5 +303,10 @@
     "title": "Build Interactive AI Apps: LangGraph Agents with Streamlit UI",
     "permalink": "langgraph-streamlit-ui",
     "date": "2026-11-30T23:56:23.268045"
+  },
+  "build a langgraph agent from scratch: implement advanced tools": {
+    "title": "Build a LangGraph Agent from Scratch: Implement Advanced Tools",
+    "permalink": "langgraph-agent-from-scratch",
+    "date": "2026-12-01T14:32:47.402278"
   }
 }
