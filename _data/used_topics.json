@@ -308,5 +308,10 @@
     "title": "Build a LangGraph Agent from Scratch: Implement Advanced Tools",
     "permalink": "langgraph-agent-from-scratch",
     "date": "2026-12-01T14:32:47.402278"
+  },
+  "how to build langsmith tuned evaluators for 82% cheaper llm judging": {
+    "title": "How to Build LangSmith Tuned Evaluators for 82% Cheaper LLM Judging",
+    "permalink": "langsmith-tuned-evaluators-cost-reduction",
+    "date": "2026-12-02T17:15:40.764378"
   }
 }
