@@ -313,5 +313,10 @@
     "title": "How to Build LangSmith Tuned Evaluators for 82% Cheaper LLM Judging",
     "permalink": "langsmith-tuned-evaluators-cost-reduction",
     "date": "2026-12-02T17:15:40.764378"
+  },
+  "building agentic workflows with langchain and llamaindex": {
+    "title": "Building Agentic Workflows with LangChain and LlamaIndex",
+    "permalink": "building-agentic-workflows-langchain-llamaindex",
+    "date": "2026-12-03T21:21:13.496434"
   }
 }
