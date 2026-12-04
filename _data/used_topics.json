@@ -318,5 +318,10 @@
     "title": "Building Agentic Workflows with LangChain and LlamaIndex",
     "permalink": "building-agentic-workflows-langchain-llamaindex",
     "date": "2026-12-03T21:21:13.496434"
+  },
+  "building ai agents with model context protocol and langchain": {
+    "title": "Building AI Agents with Model Context Protocol and LangChain",
+    "permalink": "model-context-protocol-langchain-tutorial",
+    "date": "2026-12-04T10:56:05.691255"
   }
 }
