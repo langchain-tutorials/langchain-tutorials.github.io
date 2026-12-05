@@ -328,5 +328,10 @@
     "title": "Building Cross-Container AI Agents with LangGraph and Docker",
     "permalink": "cross-container-ai-agents-langgraph",
     "date": "2026-12-05T03:21:37.050442"
+  },
+  "build durable chat memory for rag with scylladb and langchain": {
+    "title": "Build Durable Chat Memory for RAG with ScyllaDB and LangChain",
+    "permalink": "durable-chat-memory-rag-scylladb-langchain",
+    "date": "2026-12-05T19:06:02.791416"
   }
 }
