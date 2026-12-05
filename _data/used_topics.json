@@ -323,5 +323,10 @@
     "title": "Building AI Agents with Model Context Protocol and LangChain",
     "permalink": "model-context-protocol-langchain-tutorial",
     "date": "2026-12-04T10:56:05.691255"
+  },
+  "building cross-container ai agents with langgraph and docker": {
+    "title": "Building Cross-Container AI Agents with LangGraph and Docker",
+    "permalink": "cross-container-ai-agents-langgraph",
+    "date": "2026-12-05T03:21:37.050442"
   }
 }
