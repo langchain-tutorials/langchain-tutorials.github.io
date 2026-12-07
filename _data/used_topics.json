@@ -343,5 +343,10 @@
     "title": "Master GraphRAG with LangChain: 6 Advanced Architectural Patterns",
     "permalink": "graphrag-langchain-architectural-patterns",
     "date": "2026-12-06T19:02:57.060128"
+  },
+  "build hierarchical planner ai agents with langgraph and open-source llms": {
+    "title": "Build Hierarchical Planner AI Agents with LangGraph and Open-Source LLMs",
+    "permalink": "build-hierarchical-planner-ai-agent-langgraph",
+    "date": "2026-12-07T03:00:27.852170"
   }
 }
