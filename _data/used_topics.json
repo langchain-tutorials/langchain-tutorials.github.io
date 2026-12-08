@@ -348,5 +348,10 @@
     "title": "Build Hierarchical Planner AI Agents with LangGraph and Open-Source LLMs",
     "permalink": "build-hierarchical-planner-ai-agent-langgraph",
     "date": "2026-12-07T03:00:27.852170"
+  },
+  "fixing langchain agent tool calls: write better tool descriptions": {
+    "title": "Fixing LangChain Agent Tool Calls: Write Better Tool Descriptions",
+    "permalink": "langchain-agent-tool-descriptions-fix-wrong-calls",
+    "date": "2026-12-08T00:20:00.680538"
   }
 }
