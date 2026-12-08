@@ -353,5 +353,10 @@
     "title": "Fixing LangChain Agent Tool Calls: Write Better Tool Descriptions",
     "permalink": "langchain-agent-tool-descriptions-fix-wrong-calls",
     "date": "2026-12-08T00:20:00.680538"
+  },
+  "stop ai agent tool errors: writing better tool descriptions": {
+    "title": "Stop AI Agent Tool Errors: Writing Better Tool Descriptions",
+    "permalink": "stop-ai-agent-tool-errors-descriptions",
+    "date": "2026-12-08T22:13:47.034721"
   }
 }
