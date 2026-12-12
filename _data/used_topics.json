@@ -373,5 +373,10 @@
     "title": "Build Interactive AI Agents with LangChain and MCP Apps",
     "permalink": "langchain-mcp-apps-interactive-agents",
     "date": "2026-12-11T04:09:39.906846"
+  },
+  "optimize nvidia nemotron 3 ultra with langchain deep agents harness": {
+    "title": "Optimize NVIDIA Nemotron 3 Ultra with LangChain Deep Agents Harness",
+    "permalink": "langchain-deep-agents-nvidia-nemotron",
+    "date": "2026-12-12T03:57:42.627952"
   }
 }
