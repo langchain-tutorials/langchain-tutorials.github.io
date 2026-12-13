@@ -378,5 +378,10 @@
     "title": "Optimize NVIDIA Nemotron 3 Ultra with LangChain Deep Agents Harness",
     "permalink": "langchain-deep-agents-nvidia-nemotron",
     "date": "2026-12-12T03:57:42.627952"
+  },
+  "build high-performance ai agents with rust and python integration": {
+    "title": "Build High-Performance AI Agents with Rust and Python Integration",
+    "permalink": "rust-packages-ai-agents-langchain",
+    "date": "2026-12-13T02:34:34.020576"
   }
 }
