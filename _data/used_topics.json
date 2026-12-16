@@ -1,19 +1,4 @@
 {
-  "langchain ai agents: automate decisions from data insights": {
-    "title": "LangChain AI Agents: Automate Decisions from Data Insights",
-    "permalink": "langchain-ai-agents-action-automation",
-    "date": "2026-10-31T12:03:56.790654"
-  },
-  "build multimodal rag with langchain: visual document indexing": {
-    "title": "Build Multimodal RAG with LangChain: Visual Document Indexing",
-    "permalink": "langchain-multimodal-rag-visual-document-indexing",
-    "date": "2026-10-31T12:15:42.085014"
-  },
-  "master rag chatbots with langchain python: step-by-step tutorial": {
-    "title": "Master RAG Chatbots with LangChain Python: Step-by-Step Tutorial",
-    "permalink": "master-rag-chatbot-langchain-python",
-    "date": "2026-11-01T00:42:58.341792"
-  },
   "build a langchain rag chatbot in 30 minutes with python": {
     "title": "Build a LangChain RAG Chatbot in 30 Minutes with Python",
     "permalink": "langchain-rag-chatbot-tutorial",
@@ -393,5 +378,10 @@
     "title": "Build Multi-Agent AI Systems from Scratch with LangChain & LangGraph",
     "permalink": "build-multi-agent-ai-system-langchain-langgraph",
     "date": "2026-12-15T08:17:54.604424"
+  },
+  "building container-escape ai agents with langgraph and python": {
+    "title": "Building Container-Escape AI Agents with LangGraph and Python",
+    "permalink": "langchain-container-escape-ai-agents",
+    "date": "2026-12-16T04:56:43.305331"
   }
 }
