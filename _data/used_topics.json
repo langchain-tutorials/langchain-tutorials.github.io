@@ -1,9 +1,4 @@
 {
-  "build production-ready langchain agents: avoid common failures": {
-    "title": "Build Production-Ready LangChain Agents: Avoid Common Failures",
-    "permalink": "build-production-ready-langchain-agents",
-    "date": "2026-11-02T01:18:01.435955"
-  },
   "mastering langchain agent evaluation: tools, tasks & performance": {
     "title": "Mastering LangChain Agent Evaluation: Tools, Tasks & Performance",
     "permalink": "mastering-langchain-agent-evaluation",
@@ -383,5 +378,10 @@
     "title": "Orchestrating Local AI Agents with LangChain & Python Frameworks",
     "permalink": "orchestrating-local-ai-agents-python-frameworks",
     "date": "2026-12-16T20:10:06.519092"
+  },
+  "building production-ready ai agents with langgraph and langchain": {
+    "title": "Building Production-Ready AI Agents with LangGraph and LangChain",
+    "permalink": "production-ai-agents-langgraph-langchain",
+    "date": "2026-12-17T02:03:20.966150"
   }
 }
