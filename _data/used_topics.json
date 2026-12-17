@@ -383,5 +383,10 @@
     "title": "Building Production-Ready AI Agents with LangGraph and LangChain",
     "permalink": "production-ai-agents-langgraph-langchain",
     "date": "2026-12-17T02:03:20.966150"
+  },
+  "multimodal rag with docling and granite: a langchain tutorial": {
+    "title": "Multimodal RAG with Docling and Granite: A LangChain Tutorial",
+    "permalink": "multimodal-rag-docling-granite-langchain",
+    "date": "2026-12-17T17:04:47.993423"
   }
 }
