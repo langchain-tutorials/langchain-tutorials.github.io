@@ -1,9 +1,4 @@
 {
-  "mastering langchain agent evaluation: tools, tasks & performance": {
-    "title": "Mastering LangChain Agent Evaluation: Tools, Tasks & Performance",
-    "permalink": "mastering-langchain-agent-evaluation",
-    "date": "2026-11-02T20:38:41.306027"
-  },
   "langgraph: orchestrate multi-agent ai for production workflows": {
     "title": "LangGraph: Orchestrate Multi-Agent AI for Production Workflows",
     "permalink": "langgraph-multi-agent-orchestration",
@@ -388,5 +383,10 @@
     "title": "Multimodal RAG with Docling and Granite: A LangChain Tutorial",
     "permalink": "multimodal-rag-docling-granite-langchain",
     "date": "2026-12-17T17:04:47.993423"
+  },
+  "practical guide to retrieval augmented generation with langchain": {
+    "title": "Practical Guide to Retrieval Augmented Generation with LangChain",
+    "permalink": "practical-guide-to-rag-with-langchain",
+    "date": "2026-12-18T01:13:38.995577"
   }
 }
