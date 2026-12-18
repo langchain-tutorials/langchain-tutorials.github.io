@@ -1,9 +1,4 @@
 {
-  "langgraph: orchestrate multi-agent ai for production workflows": {
-    "title": "LangGraph: Orchestrate Multi-Agent AI for Production Workflows",
-    "permalink": "langgraph-multi-agent-orchestration",
-    "date": "2026-11-03T03:19:26.845935"
-  },
   "evaluate langchain agents: build a 12-metric ai evaluation harness": {
     "title": "Evaluate LangChain Agents: Build a 12-Metric AI Evaluation Harness",
     "permalink": "langchain-agent-evaluation-harness",
@@ -388,5 +383,10 @@
     "title": "Practical Guide to Retrieval Augmented Generation with LangChain",
     "permalink": "practical-guide-to-rag-with-langchain",
     "date": "2026-12-18T01:13:38.995577"
+  },
+  "build a fast rag application with together ai and langchain": {
+    "title": "Build a Fast RAG Application with Together AI and LangChain",
+    "permalink": "build-rag-application-together-ai-langchain",
+    "date": "2026-12-18T16:37:18.535716"
   }
 }
