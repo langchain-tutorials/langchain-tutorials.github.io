@@ -1,9 +1,4 @@
 {
-  "evaluate langchain agents: build a 12-metric ai evaluation harness": {
-    "title": "Evaluate LangChain Agents: Build a 12-Metric AI Evaluation Harness",
-    "permalink": "langchain-agent-evaluation-harness",
-    "date": "2026-11-03T18:14:55.808440"
-  },
   "build your first ai agent: a comprehensive langgraph python tutorial": {
     "title": "Build Your First AI Agent: A Comprehensive LangGraph Python Tutorial",
     "permalink": "langgraph-ai-agent-tutorial",
@@ -388,5 +383,10 @@
     "title": "Build a Fast RAG Application with Together AI and LangChain",
     "permalink": "build-rag-application-together-ai-langchain",
     "date": "2026-12-18T16:37:18.535716"
+  },
+  "build gis ai agents with langchain, esri, and mcp support": {
+    "title": "Build GIS AI Agents with LangChain, Esri, and MCP Support",
+    "permalink": "langchain-esri-mcp-location-intelligence-agents",
+    "date": "2026-12-19T01:00:59.802342"
   }
 }
