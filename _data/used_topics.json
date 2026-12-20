@@ -1,9 +1,4 @@
 {
-  "master langchain rag: comprehensive python guide for llm apps": {
-    "title": "Master LangChain RAG: Comprehensive Python Guide for LLM Apps",
-    "permalink": "langchain-rag-tutorial",
-    "date": "2026-11-04T18:30:22.832028"
-  },
   "build langchain cli agents with python & ollama: a hands-on guide": {
     "title": "Build LangChain CLI Agents with Python & Ollama: A Hands-On Guide",
     "permalink": "build-langchain-cli-agents-ollama",
@@ -388,5 +383,10 @@
     "title": "Build a Knowledge Graph RAG System with LangChain & Neo4j",
     "permalink": "knowledge-graph-rag-langchain-neo4j",
     "date": "2026-12-19T15:41:35.187358"
+  },
+  "build enterprise rag with langchain and amazon bedrock knowledge bases": {
+    "title": "Build Enterprise RAG with LangChain and Amazon Bedrock Knowledge Bases",
+    "permalink": "langchain-amazon-bedrock-rag-cloudformation",
+    "date": "2026-12-20T00:29:18.780650"
   }
 }
