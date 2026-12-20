@@ -1,9 +1,4 @@
 {
-  "build langchain cli agents with python & ollama: a hands-on guide": {
-    "title": "Build LangChain CLI Agents with Python & Ollama: A Hands-On Guide",
-    "permalink": "build-langchain-cli-agents-ollama",
-    "date": "2026-11-05T02:00:42.266510"
-  },
   "mastering langchain rag chunking: optimize retrieval for llms": {
     "title": "Mastering LangChain RAG Chunking: Optimize Retrieval for LLMs",
     "permalink": "mastering-langchain-rag-chunking",
@@ -388,5 +383,10 @@
     "title": "Build Enterprise RAG with LangChain and Amazon Bedrock Knowledge Bases",
     "permalink": "langchain-amazon-bedrock-rag-cloudformation",
     "date": "2026-12-20T00:29:18.780650"
+  },
+  "build healthcare ai agents with langchain and eligible mcp server": {
+    "title": "Build Healthcare AI Agents with LangChain and Eligible MCP Server",
+    "permalink": "langchain-eligible-mcp-healthcare-apis",
+    "date": "2026-12-20T15:57:33.310341"
   }
 }
