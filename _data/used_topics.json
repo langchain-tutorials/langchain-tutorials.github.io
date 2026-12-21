@@ -1,9 +1,4 @@
 {
-  "mastering langchain rag chunking: optimize retrieval for llms": {
-    "title": "Mastering LangChain RAG Chunking: Optimize Retrieval for LLMs",
-    "permalink": "mastering-langchain-rag-chunking",
-    "date": "2026-11-05T18:33:23.529983"
-  },
   "master langchain observability: debug & evaluate llm apps with langsmith": {
     "title": "Master LangChain Observability: Debug & Evaluate LLM Apps with LangSmith",
     "permalink": "langchain-observability-langsmith",
@@ -388,5 +383,10 @@
     "title": "Build Healthcare AI Agents with LangChain and Eligible MCP Server",
     "permalink": "langchain-eligible-mcp-healthcare-apis",
     "date": "2026-12-20T15:57:33.310341"
+  },
+  "pixel-native rag in langchain: visual document indexing guide": {
+    "title": "Pixel-Native RAG in LangChain: Visual Document Indexing Guide",
+    "permalink": "pixel-native-rag-langchain-visual-document-indexing",
+    "date": "2026-12-21T00:55:07.980758"
   }
 }
