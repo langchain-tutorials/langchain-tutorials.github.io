@@ -1,14 +1,4 @@
 {
-  "master langchain observability: debug & evaluate llm apps with langsmith": {
-    "title": "Master LangChain Observability: Debug & Evaluate LLM Apps with LangSmith",
-    "permalink": "langchain-observability-langsmith",
-    "date": "2026-11-06T02:00:19.335231"
-  },
-  "evaluate langchain agents: from tool calls to task completion in python": {
-    "title": "Evaluate LangChain Agents: From Tool Calls to Task Completion in Python",
-    "permalink": "evaluate-langchain-agents",
-    "date": "2026-11-06T17:49:10.136261"
-  },
   "langchain ai agents: serverless data lake access with aws fargate": {
     "title": "LangChain AI Agents: Serverless Data Lake Access with AWS Fargate",
     "permalink": "serverless-langchain-agents-data-lake-aws-fargate",
@@ -388,5 +378,10 @@
     "title": "Pixel-Native RAG in LangChain: Visual Document Indexing Guide",
     "permalink": "pixel-native-rag-langchain-visual-document-indexing",
     "date": "2026-12-21T00:55:07.980758"
+  },
+  "build ai agents with oci agent kit and oracle database mcp": {
+    "title": "Build AI Agents with OCI Agent Kit and Oracle Database MCP",
+    "permalink": "build-ai-agents-oci-agent-oracle-database-mcp",
+    "date": "2026-12-21T20:03:51.346960"
   }
 }
