@@ -1,9 +1,4 @@
 {
-  "langchain ai agents: serverless data lake access with aws fargate": {
-    "title": "LangChain AI Agents: Serverless Data Lake Access with AWS Fargate",
-    "permalink": "serverless-langchain-agents-data-lake-aws-fargate",
-    "date": "2026-11-07T01:38:03.691280"
-  },
   "langgraph multi-agent: build coordinated ai systems & prevent failures": {
     "title": "LangGraph Multi-Agent: Build Coordinated AI Systems & Prevent Failures",
     "permalink": "langgraph-multi-agent-coordination",
@@ -383,5 +378,10 @@
     "title": "Build AI Agents with OCI Agent Kit and Oracle Database MCP",
     "permalink": "build-ai-agents-oci-agent-oracle-database-mcp",
     "date": "2026-12-21T20:03:51.346960"
+  },
+  "building an enterprise ai stack: langchain agents and governance": {
+    "title": "Building an Enterprise AI Stack: LangChain Agents and Governance",
+    "permalink": "building-enterprise-ai-stack-langchain-agents",
+    "date": "2026-12-22T03:00:34.754812"
   }
 }
