@@ -1,9 +1,4 @@
 {
-  "langgraph multi-agent: build coordinated ai systems & prevent failures": {
-    "title": "LangGraph Multi-Agent: Build Coordinated AI Systems & Prevent Failures",
-    "permalink": "langgraph-multi-agent-coordination",
-    "date": "2026-11-07T16:45:16.255027"
-  },
   "build multimodal ai agents: langchain, langgraph & gemini for object detection": {
     "title": "Build Multimodal AI Agents: LangChain, LangGraph & Gemini for Object Detection",
     "permalink": "build-multimodal-agents-langchain-gemini",
@@ -383,5 +378,10 @@
     "title": "Building an Enterprise AI Stack: LangChain Agents and Governance",
     "permalink": "building-enterprise-ai-stack-langchain-agents",
     "date": "2026-12-22T03:00:34.754812"
+  },
+  "scaling rag with langchain & openai: from tiny files to tolstoy": {
+    "title": "Scaling RAG with LangChain & OpenAI: From Tiny Files to Tolstoy",
+    "permalink": "langchain-openai-rag-scaling-guide",
+    "date": "2026-12-22T17:51:14.762043"
   }
 }
