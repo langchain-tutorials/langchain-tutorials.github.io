@@ -1,9 +1,4 @@
 {
-  "langchain vs langgraph: build advanced ai workflows with python": {
-    "title": "LangChain vs LangGraph: Build Advanced AI Workflows with Python",
-    "permalink": "langchain-langgraph-ai-workflows",
-    "date": "2026-11-08T16:56:03.088633"
-  },
   "build robust langchain tool-calling agents: a python debugging guide": {
     "title": "Build Robust LangChain Tool-Calling Agents: A Python Debugging Guide",
     "permalink": "langchain-agent-debugging-guide",
@@ -383,5 +378,10 @@
     "title": "How to Pause LangGraph Agents for Human Approval and Resume After Shutdown",
     "permalink": "langgraph-human-approval-pause-resume",
     "date": "2026-12-23T01:57:45.985289"
+  },
+  "best ai agent frameworks in 2026: langgraph vs openai sdk & mastra": {
+    "title": "Best AI Agent Frameworks in 2026: LangGraph vs OpenAI SDK & Mastra",
+    "permalink": "best-ai-agent-frameworks-2026-langgraph-openai-mastra",
+    "date": "2026-12-23T17:44:23.700345"
   }
 }
