@@ -1,9 +1,4 @@
 {
-  "build robust langchain tool-calling agents: a python debugging guide": {
-    "title": "Build Robust LangChain Tool-Calling Agents: A Python Debugging Guide",
-    "permalink": "langchain-agent-debugging-guide",
-    "date": "2026-11-09T01:27:09.395360"
-  },
   "craft autonomous dev agents: langgraph multi-agent workflows": {
     "title": "Craft Autonomous Dev Agents: LangGraph Multi-Agent Workflows",
     "permalink": "langgraph-autonomous-dev-agents",
@@ -383,5 +378,10 @@
     "title": "Best AI Agent Frameworks in 2026: LangGraph vs OpenAI SDK & Mastra",
     "permalink": "best-ai-agent-frameworks-2026-langgraph-openai-mastra",
     "date": "2026-12-23T17:44:23.700345"
+  },
+  "context engineering for ai agents: best tools & langchain guide": {
+    "title": "Context Engineering for AI Agents: Best Tools & LangChain Guide",
+    "permalink": "context-engineering-ai-agents-langchain",
+    "date": "2026-12-24T02:16:14.689003"
   }
 }
