@@ -1,9 +1,4 @@
 {
-  "craft autonomous dev agents: langgraph multi-agent workflows": {
-    "title": "Craft Autonomous Dev Agents: LangGraph Multi-Agent Workflows",
-    "permalink": "langgraph-autonomous-dev-agents",
-    "date": "2026-11-09T21:18:47.107766"
-  },
   "langchain vs langgraph: build advanced rag applications (python tutorial)": {
     "title": "LangChain vs LangGraph: Build Advanced RAG Applications (Python Tutorial)",
     "permalink": "langchain-langgraph-rag-tutorial",
@@ -388,5 +383,10 @@
     "title": "Choosing AI Agent Frameworks 2026: LangChain vs LangGraph Guide",
     "permalink": "choosing-ai-agent-frameworks-langchain-langgraph",
     "date": "2026-12-24T17:33:13.777024"
+  },
+  "build a rag pipeline with langchain: step-by-step developer guide": {
+    "title": "Build a RAG Pipeline with LangChain: Step-by-Step Developer Guide",
+    "permalink": "langchain-rag-retrieval-augmented-generation-tutorial",
+    "date": "2026-12-25T02:11:02.511144"
   }
 }
