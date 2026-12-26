@@ -1,14 +1,4 @@
 {
-  "mastering langgraph: build robust multi-agent ai systems": {
-    "title": "Mastering LangGraph: Build Robust Multi-Agent AI Systems",
-    "permalink": "langgraph-multi-agent-architectures",
-    "date": "2026-11-10T18:29:34.658387"
-  },
-  "langchain vs. langgraph vs. llamaindex: building advanced rag systems": {
-    "title": "LangChain vs. LangGraph vs. LlamaIndex: Building Advanced RAG Systems",
-    "permalink": "rag-frameworks-langchain-langgraph-llamaindex",
-    "date": "2026-11-11T01:43:25.070618"
-  },
   "master langchain rag: advanced text chunking strategies for performance": {
     "title": "Master LangChain RAG: Advanced Text Chunking Strategies for Performance",
     "permalink": "langchain-rag-chunking-strategies",
@@ -388,5 +378,10 @@
     "title": "Master Agentic RAG in LangChain: Advanced Workflows (Part 2)",
     "permalink": "agentic-rag-langchain-part-2",
     "date": "2026-12-25T17:30:08.449524"
+  },
+  "securing langchain ai agents against python supply chain attacks": {
+    "title": "Securing LangChain AI Agents Against Python Supply Chain Attacks",
+    "permalink": "securing-langchain-ai-agents-supply-chain-attacks",
+    "date": "2026-12-26T02:02:10.252216"
   }
 }
