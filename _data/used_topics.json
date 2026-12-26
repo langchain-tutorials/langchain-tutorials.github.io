@@ -383,5 +383,10 @@
     "title": "Securing LangChain AI Agents Against Python Supply Chain Attacks",
     "permalink": "securing-langchain-ai-agents-supply-chain-attacks",
     "date": "2026-12-26T02:02:10.252216"
+  },
+  "testing langchain ai agents: maxim ai vs langsmith vs deepeval": {
+    "title": "Testing LangChain AI Agents: Maxim AI vs LangSmith vs DeepEval",
+    "permalink": "testing-langchain-ai-agents-frameworks-compared",
+    "date": "2026-12-26T16:46:30.181962"
   }
 }
