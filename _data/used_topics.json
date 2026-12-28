@@ -1,14 +1,4 @@
 {
-  "develop langchain agents: free sandbox tools & gemini ai integration": {
-    "title": "Develop LangChain Agents: Free Sandbox Tools & Gemini AI Integration",
-    "permalink": "langchain-agents-free-sandbox",
-    "date": "2026-11-13T02:24:33.919325"
-  },
-  "master langchain observability: debug & optimize with langsmith": {
-    "title": "Master LangChain Observability: Debug & Optimize with LangSmith",
-    "permalink": "langchain-observability-langsmith-tutorial",
-    "date": "2026-11-13T18:23:53.904779"
-  },
   "build advanced llama-2 rag chatbot: langchain, qdrant & streamlit": {
     "title": "Build Advanced LLaMA-2 RAG Chatbot: LangChain, Qdrant & Streamlit",
     "permalink": "langchain-llama2-qdrant-rag-chatbot",
@@ -378,5 +368,10 @@
     "title": "Building Production AI Agent Evaluation Harness with LangChain",
     "permalink": "building-production-ai-agent-evaluation-harness-langchain",
     "date": "2026-12-28T01:57:03.755441"
+  },
+  "build agentic route optimization workflows with langchain & python": {
+    "title": "Build Agentic Route Optimization Workflows with LangChain & Python",
+    "permalink": "langchain-agentic-route-optimization-tutorial",
+    "date": "2026-12-28T21:22:02.049009"
   }
 }
