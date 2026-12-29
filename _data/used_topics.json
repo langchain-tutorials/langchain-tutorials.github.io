@@ -1,9 +1,4 @@
 {
-  "build advanced llama-2 rag chatbot: langchain, qdrant & streamlit": {
-    "title": "Build Advanced LLaMA-2 RAG Chatbot: LangChain, Qdrant & Streamlit",
-    "permalink": "langchain-llama2-qdrant-rag-chatbot",
-    "date": "2026-11-14T01:59:01.404002"
-  },
   "build & observe arxiv rag chatbots: langchain, chainlit, literal ai": {
     "title": "Build & Observe ArXiv RAG Chatbots: LangChain, Chainlit, Literal AI",
     "permalink": "observable-arxiv-rag-langchain-chainlit",
@@ -373,5 +368,10 @@
     "title": "Build Agentic Route Optimization Workflows with LangChain & Python",
     "permalink": "langchain-agentic-route-optimization-tutorial",
     "date": "2026-12-28T21:22:02.049009"
+  },
+  "how to write langchain tool descriptions to stop wrong tool calls": {
+    "title": "How to Write LangChain Tool Descriptions to Stop Wrong Tool Calls",
+    "permalink": "langchain-agent-tool-descriptions-guide",
+    "date": "2026-12-29T04:08:11.170713"
   }
 }
