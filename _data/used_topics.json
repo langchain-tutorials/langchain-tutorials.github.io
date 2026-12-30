@@ -1,9 +1,4 @@
 {
-  "scale ai agents: langgraph multi-agent workflows beyond a2a": {
-    "title": "Scale AI Agents: LangGraph Multi-Agent Workflows Beyond A2A",
-    "permalink": "langgraph-scalable-agents",
-    "date": "2026-11-15T17:34:43.073466"
-  },
   "fine-tune langchain agents: boost tool-calling accuracy with sft/dpo": {
     "title": "Fine-Tune LangChain Agents: Boost Tool-Calling Accuracy with SFT/DPO",
     "permalink": "langchain-tool-calling-fine-tuning",
@@ -373,5 +368,10 @@
     "title": "Build Open-Source AI Coding Agents with LangGraph (2026 Tutorial)",
     "permalink": "open-source-ai-coding-agents-langgraph",
     "date": "2026-12-30T02:27:38.067875"
+  },
+  "build multi-agent ai coding workflows with open-source orchestrators": {
+    "title": "Build Multi-Agent AI Coding Workflows with Open-Source Orchestrators",
+    "permalink": "ai-coding-agent-orchestrators-tutorial",
+    "date": "2026-12-30T18:17:24.276258"
   }
 }
