@@ -1,9 +1,4 @@
 {
-  "fine-tune langchain agents: boost tool-calling accuracy with sft/dpo": {
-    "title": "Fine-Tune LangChain Agents: Boost Tool-Calling Accuracy with SFT/DPO",
-    "permalink": "langchain-tool-calling-fine-tuning",
-    "date": "2026-11-16T01:35:52.069929"
-  },
   "master langchain tool calling: build smarter ai agents with python": {
     "title": "Master LangChain Tool Calling: Build Smarter AI Agents with Python",
     "permalink": "langchain-tool-calling-ai-agents",
@@ -373,5 +368,10 @@
     "title": "Build Multi-Agent AI Coding Workflows with Open-Source Orchestrators",
     "permalink": "ai-coding-agent-orchestrators-tutorial",
     "date": "2026-12-30T18:17:24.276258"
+  },
+  "ai agent testing frameworks: langsmith vs deepeval in 2026": {
+    "title": "AI Agent Testing Frameworks: LangSmith vs DeepEval in 2026",
+    "permalink": "ai-agent-testing-frameworks-langsmith-deepeval",
+    "date": "2026-12-31T02:10:06.024899"
   }
 }
