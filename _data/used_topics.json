@@ -373,5 +373,10 @@
     "title": "AI Agent Testing Frameworks: LangSmith vs DeepEval in 2026",
     "permalink": "ai-agent-testing-frameworks-langsmith-deepeval",
     "date": "2026-12-31T02:10:06.024899"
+  },
+  "building python agents with claude sdk and langchain workflows": {
+    "title": "Building Python Agents with Claude SDK and LangChain Workflows",
+    "permalink": "claude-agent-sdk-python-langchain-workflows",
+    "date": "2026-12-31T18:24:48.600055"
   }
 }
