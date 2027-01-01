@@ -1,9 +1,4 @@
 {
-  "build your first ai agent in python with langchain: a step-by-step guide": {
-    "title": "Build Your First AI Agent in Python with LangChain: A Step-by-Step Guide",
-    "permalink": "build-langchain-ai-agent-python",
-    "date": "2026-11-17T04:20:39.362424"
-  },
   "control raspberry pi hardware with langchain llm agents & mcp": {
     "title": "Control Raspberry Pi Hardware with LangChain LLM Agents & MCP",
     "permalink": "langchain-raspberry-pi-llm-agents-mcp",
@@ -378,5 +373,10 @@
     "title": "Build a RAG System with LlamaIndex and MongoDB Atlas",
     "permalink": "build-rag-system-llamaindex-mongodb",
     "date": "2027-01-01T02:28:06.672163"
+  },
+  "building fast ai agents: python, langchain, and rust ecosystem": {
+    "title": "Building Fast AI Agents: Python, LangChain, and Rust Ecosystem",
+    "permalink": "rust-ai-agents-langchain-python",
+    "date": "2027-01-01T18:44:17.981411"
   }
 }
