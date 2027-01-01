@@ -1,9 +1,4 @@
 {
-  "master langchain tool calling: build smarter ai agents with python": {
-    "title": "Master LangChain Tool Calling: Build Smarter AI Agents with Python",
-    "permalink": "langchain-tool-calling-ai-agents",
-    "date": "2026-11-16T20:48:53.921418"
-  },
   "build your first ai agent in python with langchain: a step-by-step guide": {
     "title": "Build Your First AI Agent in Python with LangChain: A Step-by-Step Guide",
     "permalink": "build-langchain-ai-agent-python",
@@ -378,5 +373,10 @@
     "title": "Building Python Agents with Claude SDK and LangChain Workflows",
     "permalink": "claude-agent-sdk-python-langchain-workflows",
     "date": "2026-12-31T18:24:48.600055"
+  },
+  "build a rag system with llamaindex and mongodb atlas": {
+    "title": "Build a RAG System with LlamaIndex and MongoDB Atlas",
+    "permalink": "build-rag-system-llamaindex-mongodb",
+    "date": "2027-01-01T02:28:06.672163"
   }
 }
