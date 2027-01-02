@@ -1,9 +1,4 @@
 {
-  "langgraph multi-agent systems: build with mistral ai & python": {
-    "title": "LangGraph Multi-Agent Systems: Build with Mistral AI & Python",
-    "permalink": "langgraph-multi-agent-mistral-python",
-    "date": "2026-11-18T03:20:36.267179"
-  },
   "optimize langchain llm costs & block risky tool calls with jev": {
     "title": "Optimize LangChain LLM Costs & Block Risky Tool Calls with Jev",
     "permalink": "langchain-jev-cost-security",
@@ -378,5 +373,10 @@
     "title": "Build Persistent LangChain Agents with Long-Running State Storage",
     "permalink": "build-persistent-langchain-agents-long-running-state",
     "date": "2027-01-02T02:26:08.599456"
+  },
+  "build fast rag apps with together ai and llamaindex": {
+    "title": "Build Fast RAG Apps with Together AI and LlamaIndex",
+    "permalink": "together-ai-llamaindex-rag-tutorial",
+    "date": "2027-01-02T17:15:33.383369"
   }
 }
